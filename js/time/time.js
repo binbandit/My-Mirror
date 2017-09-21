@@ -56,6 +56,10 @@ time.updateTime = function () {
 				$(this).addClass('fade');
 			}
 		});
+		//This is where ill do the time reminders section...
+
+
+
 		if ($('.fade').length == 0) {
 			// Initial Update
 			$(this.timeLocation).html(diff.html());
